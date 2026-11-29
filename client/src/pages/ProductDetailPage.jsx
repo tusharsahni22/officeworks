@@ -203,7 +203,7 @@ export default function ProductDetailPage() {
   if (loading) {
     return (
       <PageWrap>
-        <p style={{ textTransform: 'uppercase', fontSize: 11, letterSpacing: '0.1em' }}>Loading formulation...</p>
+        <p style={{ textTransform: 'uppercase', fontSize: 11, letterSpacing: '0.1em' }}>Loading product specifications...</p>
       </PageWrap>
     );
   }
@@ -239,22 +239,22 @@ export default function ProductDetailPage() {
           <PriceDisplay>${product.price.toFixed(2)}</PriceDisplay>
 
           <DescriptionBlock>
-            <h3>Formulation &amp; Ritual Notes</h3>
+            <h3>Commercial Specifications &amp; Overview</h3>
             <p>{product.description}</p>
           </DescriptionBlock>
 
           <EnquireCTA onClick={() => setModalOpen(true)}>
-            Enquire for Product Allocation &amp; Gifting
+            Enquire for Bulk Quote &amp; Trade Pricing
           </EnquireCTA>
 
           <RitualPoints>
             <div className="point">
-              <strong>Active Botanical Extracts</strong>
-              Seaweed, hyaluronic acid, and spirulina.
+              <strong>AFRDI Certified Commercial Grade</strong>
+              Engineered for continuous 8+ hour commercial workplace use with 10-year manufacturer warranty.
             </div>
             <div className="point">
-              <strong>Clean Conscious Luxury</strong>
-              Cruelty-free, recyclable ocean plastics.
+              <strong>30-Day B2B Trade &amp; Metro Delivery</strong>
+              Free commercial metro delivery on orders over $55 with volume fitout support.
             </div>
           </RitualPoints>
         </MetaPanel>
