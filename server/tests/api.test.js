@@ -21,14 +21,13 @@ describe('Product Catalogue API Test Suite', () => {
   });
 
   it('GET /api/products with search term should filter products', async () => {
-    // Search for a keyword present in both Fake Store API ("cotton" or "jacket") and Fallback data
-    const res = await request(app).get('/api/products?search=cotton');
+    const res = await request(app).get('/api/products?search=ergonomic');
     expect(res.status).toBe(200);
     expect(res.body.success).toBe(true);
     expect(Array.isArray(res.body.data)).toBe(true);
     expect(res.body.data.length).toBeGreaterThan(0);
     const matched = res.body.data.every((p) =>
-      `${p.title} ${p.description} ${p.category}`.toLowerCase().includes('cotton')
+      `${p.title} ${p.description} ${p.category}`.toLowerCase().includes('ergonomic')
     );
     expect(matched).toBe(true);
   });
